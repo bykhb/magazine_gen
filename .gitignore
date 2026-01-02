@@ -1,0 +1,44 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+ENV/
+.venv
+
+# 이미지 파일
+input_images/*.jpg
+input_images/*.jpeg
+input_images/*.png
+input_images/*.JPG
+input_images/*.JPEG
+input_images/*.PNG
+!input_images/.gitkeep
+
+output_images/*
+!output_images/.gitkeep
+
+template/*.png
+template/*.jpg
+template/*.json
+!template/.gitkeep
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# API 키
+.env
+config.json
+*_api_key.txt
+
